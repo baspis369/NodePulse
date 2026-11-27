@@ -1,0 +1,17 @@
+/data/
+/data-before-repair-*/
+/data-recovered-*/
+/.smoke-*/
+/.tools/
+/node_modules/
+/Start-NodePulse.cmd
+/Start-NodePulse-Tailscale.cmd
+/Start-NodePulse-AI.cmd
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.log
+master.key
+.env
+.env.*
+*.before-ai
